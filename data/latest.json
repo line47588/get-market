@@ -1,10 +1,10 @@
 {
-  "ts": "2026-12-24T23:45:36.142Z",
+  "ts": "2026-12-25T03:25:05.550Z",
   "xauusd": 3636.98999,
   "xagusd": 42.622002,
   "fng": {
-    "value": 13,
+    "value": 15,
     "classification": "Extreme Fear"
   },
-  "usd_thb": 33.88
+  "usd_thb": 33.96
 }
